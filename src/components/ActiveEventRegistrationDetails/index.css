@@ -1,0 +1,75 @@
+.active-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  margin-top: 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  background-color: #f9f9f9;
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.active-image {
+  width: 200px;
+  height: auto;
+  margin-bottom: 16px;
+
+}
+
+.active-heading {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.active-text {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.active-button {
+  background-color: #0b69ff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.active-button:hover {
+  background-color: #0053c7;
+}
+
+/* Status-specific colors */
+.active-container.closed {
+  border-color: #ff4d4f;
+  background-color: #fff5f5;
+}
+
+.active-container.registered {
+  border-color: #52c41a;
+  background-color: #f6ffed;
+}
+
+.active-container.yet {
+  border-color: #1890ff;
+  background-color: #e6f7ff;
+}
+
+.active-container.default {
+  border-color: #d9d9d9;
+  background-color: #fafafa;
+}
+
+.active-message {
+  font-size: 16px;
+  color: #777;
+}

@@ -1,0 +1,31 @@
+/* Write your CSS here */
+.bg-container {
+  display: flex;
+  flex-direction: row;
+}
+.festProg {
+  width: 50vw;
+  background-color: #475569;
+  background-size: cover;
+  min-height: 100vh;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+.ulContainer {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  list-style-type: none;
+}
+.head {
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 34px;
+}
+
+.registrationDetails{
+  display: flex;
+  width: 50vw;
+  justify-content: center;
+  align-items: center;
+}
